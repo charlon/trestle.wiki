@@ -49,7 +49,7 @@ At this point, you may want to start version controlling your project (see Versi
 
     $ python manage.py startapp [app_name]
 
-Version Controll
-----------------
+Version Control
+---------------
 
 aslkdfjalskdjfa;lksd
