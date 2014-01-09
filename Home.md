@@ -20,7 +20,10 @@ Note: I typically name my virtualenv the same as my repository in Github. This a
 
 **Nodeenv:**
 
-    $ pip install nodeenv$ nodeenv -p$ npm install lessProject scaffold
+    $ pip install nodeenv$ nodeenv -p$ npm install less
+
+Project scaffold
+----------------
 
 Concepts: Adaptive design, mobile-first, RESS, responsive web design - whatever you want to call it! Includes: Bootstrap3/Normalize, Django Compressor, MobileESP, LessCSS
 
@@ -45,3 +48,8 @@ At this point, you may want to start version controlling your project (see Versi
 **Install apps**
 
     $ python manage.py startapp [app_name]
+
+Version Controll
+----------------
+
+aslkdfjalskdjfa;lksd
