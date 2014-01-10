@@ -3,8 +3,10 @@
 Design concepts
 ---------------
 
+* Adaptive web design
 * Mobile-first
 * RESS
+* Responsive web design
 
 What's included:
 
