@@ -2,10 +2,12 @@
 
 Design concepts
 ---------------
+
     * Mobile-first
     * RESS
 
 What's included:
+
     * Compressor
     * MobileESP
     * LessCSS
