@@ -3,14 +3,17 @@
 Design concepts
 ---------------
 
-    * Mobile-first
-    * RESS
+* Mobile-first
+* RESS
 
 What's included:
 
-    * Compressor
-    * MobileESP
-    * LessCSS
+* Normalize.css
+* Bootstrap3
+* Compressor
+* MobileESP
+* LessCSS
+* HandlebarsJS
 
 Setup
 =====
