@@ -15,4 +15,4 @@ What's included:
 * LessCSS
 * HandlebarsJS
 
-How to setup a project using Django Scaffold, read : https://github.com/charlon/django-scaffold-template/wiki/Setup
+How to setup a project using Django Scaffold, [setup](https://github.com/charlon/django-scaffold-template/wiki/Setup)
