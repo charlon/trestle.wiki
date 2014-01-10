@@ -38,7 +38,7 @@ Concepts: Adaptive design, mobile-first, RESS, responsive web design - whatever 
 
     $ cd [project_name]$ python manage.py runserver --settings=[project_name].settings.local 0.0.0.0:8000
 
-At this point, you may want to start version controlling your project (see Version Control).
+At this point, you may want to start version controlling your project (read [Version Control](https://github.com/charlon/django-scaffold-template/wiki/Version-Control)).
 
 **Install apps**
 
