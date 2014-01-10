@@ -1,9 +1,6 @@
-Setup
-=====
-
-   * Virtual environments
-   * Project scaffold
-   * Version control
+* Virtual environments
+* Project scaffold
+* Version control
 
 Virtual environments
 --------------------
