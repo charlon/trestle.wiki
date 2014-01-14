@@ -10,13 +10,16 @@ Make sure that virtualenv is installed. You may need to install nodeenv for runn
 **Virtualenv:**
 
     $ virtualenv [repo-name]
-    $ cd [repo-name]$ source bin/activate
+    $ cd [repo-name]
+    $ source bin/activate
 
 Note: I typically name my virtualenv the same as my repository in Github. This allows for consistency if collaborating with others or just having to clone the repo on another machine.
 
 **Nodeenv:**
 
-    $ pip install nodeenv$ nodeenv -p$ npm install less
+    $ pip install nodeenv
+    $ nodeenv -p
+    $ npm install less
 
 Project scaffold
 ----------------
