@@ -36,7 +36,8 @@ Concepts: Adaptive design, mobile-first, RESS, responsive web design - whatever 
 
 **Install dependencies:**
 
-    $ cd [project_name]$ pip install -r requirements.txt
+    $ cd [project_name]
+    $ pip install -r requirements.txt
 
 **Run server (using local settings):**
 
