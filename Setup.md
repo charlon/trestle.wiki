@@ -41,7 +41,8 @@ Concepts: Adaptive design, mobile-first, RESS, responsive web design - whatever 
 
 **Run server (using local settings):**
 
-    $ cd [project_name]$ python manage.py runserver --settings=[project_name].settings.local 0.0.0.0:8000
+    $ cd [project_name]
+    $ python manage.py runserver --settings=[project_name].settings.local 0.0.0.0:8000
 
 **Install apps**
 
