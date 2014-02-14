@@ -1,4 +1,4 @@
-**Django Scaffold** is a project template for building adaptive web applications.
+**Scaffold** is a Django project template for building adaptive web applications.
 
 Design concepts
 ---------------
@@ -15,6 +15,5 @@ What's included:
 * Compressor
 * MobileESP
 * LessCSS
-* HandlebarsJS
 
 How to setup a project using Django Scaffold (read [Setup](https://github.com/charlon/django-scaffold-template/wiki/Setup))
