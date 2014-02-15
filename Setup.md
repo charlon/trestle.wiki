@@ -24,7 +24,7 @@ Note: I typically name my virtualenv the same as my repository in Github. This a
 Project scaffold
 ----------------
 
-Read about the scaffold concepts here: sadfkljasdkfl
+(read [Design Concepts](https://github.com/charlon/django-scaffold-template/wiki/Home)).
 
 **Install Django:**
 
