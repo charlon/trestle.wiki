@@ -39,11 +39,11 @@ Concepts: Adaptive design, mobile-first, RESS, responsive web design - whatever 
     $ cd [project_name]
     $ pip install -r requirements.txt
 
-**Export local settings into terminal:**
+**Export (local) settings into terminal:**
 
     $ export DJANGO_SETTINGS_MODULE=[project_name].settings.local
 
-**Run server (using local settings):**
+**Run server:**
 
     $ python manage.py runserver 0.0.0.0:8000
 
