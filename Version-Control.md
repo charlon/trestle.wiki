@@ -1,7 +1,10 @@
 Github/Bitbut
 --------------------
 
-Create a repository in your preferred version control system (Git).
+**Create a repository in your preferred version control system (Git)**
+
+    1.ksladjf
+    2.alksfjdlaskd
 
 **Virtualenv:**
 
