@@ -1,3 +1,13 @@
+Github/Bitbut
+--------------------
+
+Create a repository in your preferred version control system (Git).
+
+**Virtualenv:**
+
+    $ virtualenv [repo-name]
+    $ cd [repo-name]
+    $ source bin/activate
 
 (project_env)$ cd ~/Django/adaptive-example
 
