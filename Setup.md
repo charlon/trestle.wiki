@@ -47,11 +47,12 @@ You may want to read about all the concepts that Scaffold incorporates into the 
 
     $ python manage.py runserver 0.0.0.0:8000
 
+At this point, you may want to start version controlling your project (read [Version Control](https://github.com/charlon/django-scaffold-template/wiki/Version-Control)).
+
 **Install apps**
 
     $ python manage.py startapp [app_name]
 
-At this point, you may want to start version controlling your project (read [Version Control](https://github.com/charlon/django-scaffold-template/wiki/Version-Control)).
 
 
 
