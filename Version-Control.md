@@ -10,12 +10,6 @@ Github/Bitbucket
 Project Versioning
 ------------------
 
-**Virtualenv:**
-
-    $ virtualenv [repo-name]
-    $ cd [repo-name]
-    $ source bin/activate
-
 initialize the git repository
 
     (repo-name)$ git init
