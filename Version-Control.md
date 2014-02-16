@@ -22,7 +22,7 @@ initialize the git repository
 
 add the remove github repository, pull .gitignore file
 
-    (repo-name)$ git remote add origin  https://github.com/charlon/adaptive-example.git
+    (repo-name)$ git remote add origin  https://github.com/charlon/your-repository-name.git
     (repo-name)$ git pull origin master
 
 add the current project
