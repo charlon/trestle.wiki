@@ -3,8 +3,9 @@ Github/Bitbut
 
 **Create a repository in your preferred version control system (Git)**
 
-    1.ksladjf
-    2.alksfjdlaskd
+    1.Name the repository 
+    2.Create a Python based .gitignore
+    3.Create a README.md 
 
 **Virtualenv:**
 
