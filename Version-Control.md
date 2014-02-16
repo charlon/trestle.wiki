@@ -32,4 +32,4 @@ add the current project
 commit and push back to the remote github repository
 
     (repo-name)$ git commit -m “Initial Django project commit.”
-    (repo-name)$ git push -u origin mast{er
+    (repo-name)$ git push -u origin master
