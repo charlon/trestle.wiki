@@ -1,4 +1,4 @@
-**Scaffold** is a Django project template for building adaptive web applications.
+**Trestle** is a Django project template for building adaptive web applications.
 
 Design concepts
 ---------------
