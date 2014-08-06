@@ -32,7 +32,7 @@ You may want to read about all the concepts that Scaffold incorporates into the 
 
 **Start project using template**
 
-    $ django-admin.py startproject --template=https://github.com/charlon/django-scaffold-template/archive/master.zip --extension=py,in,html [project_name]
+    $ django-admin.py startproject --template=https://github.com/charlon/trestle/archive/master.zip --extension=py,in,html [project_name]
 
 **Install dependencies:**
 
@@ -47,7 +47,7 @@ You may want to read about all the concepts that Scaffold incorporates into the 
 
     $ python manage.py runserver 0.0.0.0:8000
 
-At this point, you may want to start version controlling your project (read [Version Control](https://github.com/charlon/django-scaffold-template/wiki/Version-Control)).
+At this point, you may want to start version controlling your project (read [Version Control](https://github.com/charlon/trestle/wiki/Version-Control)).
 
 **Install apps**
 
