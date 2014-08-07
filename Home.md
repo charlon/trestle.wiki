@@ -16,4 +16,4 @@ What's included:
 * MobileESP
 * LessCSS
 
-How to setup a project using Trestle (read [Setup](https://github.com/charlon/django-scaffold-template/wiki/Setup))
+How to setup a project using Trestle (read [Setup](https://github.com/charlon/trestle/wiki/Setup))
