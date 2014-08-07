@@ -10,20 +10,20 @@ Github/Bitbucket
 Project Versioning
 ------------------
 
-initialize the git repository
+Back in your project, initialize the git repository
 
     (repo-name)$ git init
 
-add the remove github repository, pull .gitignore file
+Add the remote Github repository, pull .gitignore file
 
     (repo-name)$ git remote add origin  https://github.com/charlon/your-repository-name.git
     (repo-name)$ git pull origin master
 
-add the current project
+Add the current project
 
     (repo-name)$ git add project_name
 
-commit and push back to the remote github repository
+Commit and push back to the remote Github repository
 
     (repo-name)$ git commit -m “Initial Django project commit.”
     (repo-name)$ git push -u origin master
