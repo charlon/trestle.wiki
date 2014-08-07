@@ -1,7 +1,7 @@
 Github/Bitbucket
 ----------------
 
-**Create a repository in your preferred version control system (Git)**
+**Create a repository in your preferred version control system (i.e. Github)**
 
     1.Name the repository 
     2.Create a Python based .gitignore
