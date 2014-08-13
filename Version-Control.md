@@ -10,9 +10,9 @@ Github/Bitbucket
 Project Versioning
 ------------------
 
-Back in your repository, initialize the git repository
+Back in your repository root, initialize the git repository
 
-    (repo-name)$ cd /repo-name
+    (repo-name)$ cdvirtualenv
     (repo-name)$ git init
 
 Add the remote Github repository, pull .gitignore file
