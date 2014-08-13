@@ -39,7 +39,7 @@ You may want to read about all the concepts that Scaffold incorporates into the 
     $ cd [project_name]
     $ pip install -r requirements.txt
 
-**Export (local) settings into terminal:**
+**Set environment variable for local settings into terminal:**
 
     $ export DJANGO_SETTINGS_MODULE=[project_name].settings.local
 
