@@ -1,7 +1,7 @@
 Github/Bitbucket
 ----------------
 
-**Create a repository in your preferred version control system (i.e. Github)**
+**Create a repository**
 
     1.Name the repository 
     2.Create a .gitignore
