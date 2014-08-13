@@ -17,7 +17,7 @@ Back in your project root, initialize the git repository
 
 Add the remote Github repository, pull .gitignore file
 
-    (repo-name)$ git remote add origin  https://github.com/charlon/your-repository-name.git
+    (repo-name)$ git remote add origin https://github.com/charlon/your-repository-name.git
     (repo-name)$ git pull origin master
 
 Add the current project's contents
