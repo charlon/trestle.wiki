@@ -4,7 +4,7 @@ Github/Bitbucket
 **Create a repository in your preferred version control system (i.e. Github)**
 
     1.Name the repository 
-    2.Create a Python based .gitignore
+    2.Create a .gitignore
     3.Create a README.md 
 
 Project Versioning
