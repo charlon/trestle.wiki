@@ -10,9 +10,9 @@ Github/Bitbucket
 Project Versioning
 ------------------
 
-Back in your repository root, initialize the git repository
+Back in your project root, initialize the git repository
 
-    (repo-name)$ cd /repo-name
+    (repo-name)$ cd /project-name
     (repo-name)$ git init
 
 Add the remote Github repository, pull .gitignore file
@@ -20,9 +20,9 @@ Add the remote Github repository, pull .gitignore file
     (repo-name)$ git remote add origin  https://github.com/charlon/your-repository-name.git
     (repo-name)$ git pull origin master
 
-Add the current project
+Add the current project's contents
 
-    (repo-name)$ git add project_name
+    (repo-name)$ git add .
 
 Commit and push back to the remote Github repository
 
