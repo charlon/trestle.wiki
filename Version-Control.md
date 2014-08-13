@@ -15,10 +15,10 @@ Back in your project root, initialize the git repository
     (repo-name)$ cd /project-name
     (repo-name)$ git init
 
-Add the remote Github repository, pull .gitignore file
+Add the remote repository add .gitignore (to block non-version controlled items)
 
     (repo-name)$ git remote add origin https://github.com/charlon/your-repository-name.git
-    (repo-name)$ git pull origin master
+    (repo-name)$ git add .gitignore
 
 Add the current project's contents
 
