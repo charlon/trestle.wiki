@@ -9,11 +9,11 @@ Make sure that virtualenv is installed. You may need to install nodeenv for runn
 
 **Virtualenv:**
 
-    $ virtualenv [repo-name]
-    $ cd [repo-name]
+    $ virtualenv [projectenv]
+    $ cd [projectenv]
     $ source bin/activate
 
-Note: I typically name my virtualenv the same as my repository in Github. This allows for consistency if collaborating with others or just having to clone the repo on another machine.
+Note: I typically name my virtualenv by taking the project name and adding "env" to it.
 
 **Nodeenv:**
 
@@ -28,30 +28,30 @@ You may want to read about all the concepts that Scaffold incorporates into the 
 
 **Install Django:**
 
-    $ pip install django
+    $ (projectenv) pip install django
 
 **Start project using template**
 
-    $ django-admin.py startproject --template=https://github.com/charlon/trestle/archive/master.zip --extension=py,in,html [project_name]
+    $ (projectenv) django-admin.py startproject --template=https://github.com/charlon/trestle/archive/master.zip --extension=py,in,html [project_name]
 
 **Install dependencies:**
 
-    $ cd [project_name]
-    $ pip install -r requirements.txt
+    $ (projectenv) cd [project_name]
+    $ (projectenv) pip install -r requirements.txt
 
 **Set environment variable for local settings into terminal:**
 
-    $ export DJANGO_SETTINGS_MODULE=[project_name].settings.local
+    $ (projectenv) export DJANGO_SETTINGS_MODULE=[project_name].settings.local
 
 **Run server:**
 
-    $ python manage.py runserver 0.0.0.0:8000
+    $ (projectenv) python manage.py runserver 0.0.0.0:8000
 
 At this point, you may want to start version controlling your project (read [Version Control](https://github.com/charlon/trestle/wiki/Version-Control)).
 
 **Install apps**
 
-    $ python manage.py startapp [app_name]
+    $ (projectenv) python manage.py startapp [app_name]
 
 **Update local settings**
 
