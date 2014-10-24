@@ -53,6 +53,4 @@ At this point, you may want to start version controlling your project (read [Ver
 
     $ (projectenv) python manage.py startapp [app_name]
 
-**Update local settings**
-
 
