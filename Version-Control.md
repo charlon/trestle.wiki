@@ -1,32 +1,30 @@
 Github/Bitbucket
 ----------------
 
-**Create a repository**
+**Create an empty repository**
 
-    1.Name the repository 
-    2.Create a .gitignore
-    3.Create a README.md 
+    1. Name the repository the same as your Django project 
 
 Project Versioning
 ------------------
 
 Back in your project root, initialize the git repository
 
-    (repo-name)$ cd /project-name
-    (repo-name)$ git init
+    (projectenv)$ cd /project_name
+    (projectenv)$ git init
 
-Add the remote repository add .gitignore (to block non-version controlled items)
+First, add the .gitignore file to the  remote repository (to block non-version controlled items)
 
-    (repo-name)$ git remote add origin https://github.com/charlon/your-repository-name.git
-    (repo-name)$ git add .gitignore
-    (repo-name)$ git commit -m "Adding the Git ignore file."
-    (repo-name)$ git push -u origin master
+    (projectenv)$ git remote add origin https://github.com/charlon/your-repository-name.git
+    (projectenv)$ git add .gitignore
+    (projectenv)$ git commit -m "Adding the Git ignore file."
+    (projectenv)$ git push -u origin master
 
-Add the current project's contents
+Second, add the rest of the project's contents
 
-    (repo-name)$ git add .
+    (projectenv)$ git add .
 
 Commit and push back to the remote Github repository
 
-    (repo-name)$ git commit -m "Initial Django project commit."
-    (repo-name)$ git push
+    (projectenv)$ git commit -m "Initial Django project commit."
+    (projectenv)$ git push
