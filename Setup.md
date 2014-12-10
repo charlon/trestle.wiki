@@ -39,6 +39,16 @@ You may want to read about all the concepts that Scaffold incorporates into the 
     $ (projectenv) cd [project_name]
     $ (projectenv) pip install -r requirements.txt
 
+**Create local_settings.py**
+    
+    $ (projectenv) cp projectname/local_example.py projectname/local_settings.py
+
+**Update local_settings.py settings**
+
+Generate a secret key for your project using the URL provided
+
+    SECRET_KEY = ''
+
 **Run server:**
 
     $ (projectenv) python manage.py runserver 0.0.0.0:8000
