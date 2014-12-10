@@ -5,8 +5,9 @@ Design concepts
 
 * Adaptive web design
 * Mobile-first
-* RESS
-* Responsive web design
+* Responsive web design + Server-side technology (RESS)
+* Critical-path optimization
+* Above-the-fold design approach
 
 What's included:
 
