@@ -39,10 +39,6 @@ You may want to read about all the concepts that Scaffold incorporates into the 
     $ (projectenv) cd [project_name]
     $ (projectenv) pip install -r requirements.txt
 
-**Set environment variable for local settings into terminal:**
-
-    $ (projectenv) export DJANGO_SETTINGS_MODULE=[project_name].settings.local
-
 **Run server:**
 
     $ (projectenv) python manage.py runserver 0.0.0.0:8000
