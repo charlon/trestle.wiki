@@ -8,6 +8,7 @@ Design concepts
 * Responsive web design + Server-side technology (RESS)
 * Critical-path optimization
 * Above-the-fold design approach
+* Push-state page handling
 
 What's included:
 
@@ -16,5 +17,6 @@ What's included:
 * Compressor
 * MobileESP
 * LessCSS
+* EasyPJAX
 
 How to setup a project using Trestle (read [Setup](https://github.com/charlon/trestle/wiki/Setup))
